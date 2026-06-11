@@ -1,4 +1,4 @@
-### Hi there 👋, Hi, I'm Matheus Peixoto!
+### Matheus Peixoto!
 #### Backend Developer | Node.js | AI Integrations | REST APIs | Process Automation | Computer Science @ UNISINOS
 I build backend systems, AI-powered applications and automation solutions that solve real-world problems.
 
@@ -8,5 +8,13 @@ I am passionate about backend development, software architecture, APIs and techn
 
 Skills: Node.js / JavaScript / PHP / MySQL / PostgreSQL / REST APIs / Cloudflare Workers / AI Integrations / RAG / Vector Search / Git / Linux / Python / R 
 
+## Featured Projects
 
+### AI Scientific Chatbot
+Production chatbot powered by AI and a vectorized scientific knowledge base.
 
+Tech:
+Node.js • Cloudflare Workers • RAG • Semantic Search • JavaScript
+
+### Excel Data Consolidator
+Utility for automatically merging and processing spreadsheet datasets.
